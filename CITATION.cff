@@ -2,8 +2,8 @@ cff-version: 1.2.0
 message: "If you use this code or these results, please cite them as below."
 type: software
 title: "Code and results for: Cross-area prediction from V1 in human visual cortex is mostly linear, with a small but consistent nonlinear component"
-version: "1.0.0"
-date-released: "2026-12-07"
+version: "1.0.1"
+date-released: 2026-12-07
 license: MIT
 repository-code: "https://github.com/eliasvarkey/nsd-v1-to-hv4-prediction"
 authors:
