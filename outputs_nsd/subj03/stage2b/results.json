@@ -1,0 +1,197 @@
+{
+  "subject": 3,
+  "grid": {
+    "hidden": [
+      [
+        512
+      ]
+    ],
+    "weight_decay": [
+      0.0001,
+      0.01,
+      0.1
+    ],
+    "lr": [
+      0.001,
+      0.0003
+    ]
+  },
+  "batch": 128,
+  "patience": 20,
+  "max_epochs": 300,
+  "inner_val_fraction": 0.15,
+  "optimizer": "AdamW",
+  "refit_on_full_train": true,
+  "ridge_reference": 0.6632667996944266,
+  "mlp_relu": {
+    "search": [
+      {
+        "hidden": [
+          512
+        ],
+        "weight_decay": 0.0001,
+        "lr": 0.001,
+        "inner_val_r": 0.6217081539311146,
+        "best_epoch": 7,
+        "hit_max_epochs": false
+      },
+      {
+        "hidden": [
+          512
+        ],
+        "weight_decay": 0.0001,
+        "lr": 0.0003,
+        "inner_val_r": 0.6264390493811316,
+        "best_epoch": 14,
+        "hit_max_epochs": false
+      },
+      {
+        "hidden": [
+          512
+        ],
+        "weight_decay": 0.01,
+        "lr": 0.001,
+        "inner_val_r": 0.6224401033774263,
+        "best_epoch": 7,
+        "hit_max_epochs": false
+      },
+      {
+        "hidden": [
+          512
+        ],
+        "weight_decay": 0.01,
+        "lr": 0.0003,
+        "inner_val_r": 0.6267638875670468,
+        "best_epoch": 11,
+        "hit_max_epochs": false
+      },
+      {
+        "hidden": [
+          512
+        ],
+        "weight_decay": 0.1,
+        "lr": 0.001,
+        "inner_val_r": 0.6224261617360954,
+        "best_epoch": 7,
+        "hit_max_epochs": false
+      },
+      {
+        "hidden": [
+          512
+        ],
+        "weight_decay": 0.1,
+        "lr": 0.0003,
+        "inner_val_r": 0.6270057016155246,
+        "best_epoch": 14,
+        "hit_max_epochs": false
+      }
+    ],
+    "selected": {
+      "hidden": [
+        512
+      ],
+      "weight_decay": 0.1,
+      "lr": 0.0003
+    },
+    "refit_epochs": 12,
+    "test_mean_r_per_seed": [
+      0.637990764918278,
+      0.637426710605607,
+      0.6325470991450473,
+      0.6361298901557686,
+      0.6333304729651394,
+      0.6355881869695271,
+      0.6373348131740642,
+      0.6346242889286662,
+      0.6333799277877005,
+      0.635302194426913
+    ],
+    "test_mean_r_seed_avg": 0.6353654349076712
+  },
+  "mlp_linear": {
+    "search": [
+      {
+        "hidden": [
+          512
+        ],
+        "weight_decay": 0.0001,
+        "lr": 0.001,
+        "inner_val_r": 0.637086667427374,
+        "best_epoch": 7,
+        "hit_max_epochs": false
+      },
+      {
+        "hidden": [
+          512
+        ],
+        "weight_decay": 0.0001,
+        "lr": 0.0003,
+        "inner_val_r": 0.6442821857857702,
+        "best_epoch": 26,
+        "hit_max_epochs": false
+      },
+      {
+        "hidden": [
+          512
+        ],
+        "weight_decay": 0.01,
+        "lr": 0.001,
+        "inner_val_r": 0.637138172683913,
+        "best_epoch": 7,
+        "hit_max_epochs": false
+      },
+      {
+        "hidden": [
+          512
+        ],
+        "weight_decay": 0.01,
+        "lr": 0.0003,
+        "inner_val_r": 0.6443440143256526,
+        "best_epoch": 26,
+        "hit_max_epochs": false
+      },
+      {
+        "hidden": [
+          512
+        ],
+        "weight_decay": 0.1,
+        "lr": 0.001,
+        "inner_val_r": 0.6376176929459032,
+        "best_epoch": 7,
+        "hit_max_epochs": false
+      },
+      {
+        "hidden": [
+          512
+        ],
+        "weight_decay": 0.1,
+        "lr": 0.0003,
+        "inner_val_r": 0.6449004589182773,
+        "best_epoch": 26,
+        "hit_max_epochs": false
+      }
+    ],
+    "selected": {
+      "hidden": [
+        512
+      ],
+      "weight_decay": 0.1,
+      "lr": 0.0003
+    },
+    "refit_epochs": 22,
+    "test_mean_r_per_seed": [
+      0.6533159615829461,
+      0.6518595437201955,
+      0.6513070097561116,
+      0.6434616237037876,
+      0.6479225634859318,
+      0.647117538768307,
+      0.649504315410337,
+      0.6532814655470438,
+      0.6519521423808312,
+      0.651955716011126
+    ],
+    "test_mean_r_seed_avg": 0.6501677880366618
+  },
+  "seconds": 392.4
+}

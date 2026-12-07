@@ -1,0 +1,19 @@
+cff-version: 1.2.0
+message: "If you use this code or these results, please cite them as below."
+type: software
+title: "Code and results for: Cross-area prediction from V1 in human visual cortex is mostly linear, with a small but consistent nonlinear component"
+version: "1.0.0"
+date-released: "2026-12-07"
+license: MIT
+repository-code: "https://github.com/eliasvarkey/nsd-v1-to-hv4-prediction"
+authors:
+  - family-names: "Varkey"
+    given-names: "Elias"
+    affiliation: "CPX Lab, California State University, Long Beach, CA, USA"
+keywords:
+  - visual cortex
+  - fMRI
+  - Natural Scenes Dataset
+  - kernel ridge regression
+  - encoding models
+abstract: "Analysis code, per-subject results and figure scripts for a study of whether nonlinear models are needed to predict V2, V3 and hV4 responses from V1 responses in the Natural Scenes Dataset (8 subjects) with replication in vim-1 (2 subjects). No data are included."

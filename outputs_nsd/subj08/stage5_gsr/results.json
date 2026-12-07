@@ -1,0 +1,58 @@
+{
+  "subject": 8,
+  "mean_variance_removed_by_gsr": 0.2329993025928428,
+  "targets": {
+    "V2": {
+      "r_ridge": 0.7655294137079928,
+      "r_krr": 0.7675818724099089,
+      "gain": 0.0020524587019162804,
+      "gain_ci95": [
+        0.0017185684596914901,
+        0.0023737533246498865
+      ],
+      "headroom_share": 0.007905687925190736,
+      "raw_r_ridge": 0.8168686064499197,
+      "raw_gain": 0.0008667126622486154,
+      "krr_gamma_mult": 0.03125,
+      "krr_alpha": 0.01,
+      "ridge_alpha": 1000.0,
+      "krr_at_edge": false,
+      "ridge_alpha_at_edge": false
+    },
+    "V3": {
+      "r_ridge": 0.7111507159328547,
+      "r_krr": 0.7127891545850511,
+      "gain": 0.001638438652196537,
+      "gain_ci95": [
+        0.0009692227711548322,
+        0.0022967511116235226
+      ],
+      "headroom_share": 0.004586252461168721,
+      "raw_r_ridge": 0.7749821386426916,
+      "raw_gain": 0.0010599749318718616,
+      "krr_gamma_mult": 0.0625,
+      "krr_alpha": 0.03162277660168379,
+      "ridge_alpha": 1000.0,
+      "krr_at_edge": false,
+      "ridge_alpha_at_edge": false
+    },
+    "hV4": {
+      "r_ridge": 0.6221259190950879,
+      "r_krr": 0.6257317909068617,
+      "gain": 0.003605871811773786,
+      "gain_ci95": [
+        0.0025944662631592554,
+        0.004509702807364297
+      ],
+      "headroom_share": 0.007515147431714407,
+      "raw_r_ridge": 0.7083950545029071,
+      "raw_gain": 0.0012639513850288295,
+      "krr_gamma_mult": 0.0625,
+      "krr_alpha": 0.03162277660168379,
+      "ridge_alpha": 2154.4346900318824,
+      "krr_at_edge": false,
+      "ridge_alpha_at_edge": false
+    }
+  },
+  "seconds": 1618.0
+}

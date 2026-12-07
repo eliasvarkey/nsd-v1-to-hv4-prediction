@@ -1,0 +1,58 @@
+{
+  "subject": 5,
+  "n_pc": 1000,
+  "feature_layers": [
+    "alexnet conv5 (3x3 pooled)",
+    "alexnet fc6"
+  ],
+  "targets": {
+    "V2": {
+      "r_ridge": 0.8246124842672241,
+      "r_krr": 0.8250845900171039,
+      "gain": 0.00047210574987993756,
+      "krr_gamma_mult": 0.0078125,
+      "krr_alpha": 0.001,
+      "krr_at_edge": false
+    },
+    "V3": {
+      "r_ridge": 0.7327735975252332,
+      "r_krr": 0.7339083976449812,
+      "gain": 0.0011348001197480548,
+      "krr_gamma_mult": 0.03125,
+      "krr_alpha": 0.01,
+      "krr_at_edge": false
+    },
+    "hV4": {
+      "r_ridge": 0.6008060846547877,
+      "r_krr": 0.6024513534587062,
+      "gain": 0.0016452688039183204,
+      "krr_gamma_mult": 0.015625,
+      "krr_alpha": 0.01,
+      "krr_at_edge": false
+    }
+  },
+  "prediction_r": {
+    "V2": {
+      "image_only": 0.4391405365772383,
+      "v1_only": 0.8514747865632284,
+      "image_plus_v1": 0.8415248371125137
+    },
+    "V3": {
+      "image_only": 0.4080563290552744,
+      "v1_only": 0.757340967293245,
+      "image_plus_v1": 0.761046657750773
+    },
+    "hV4": {
+      "image_only": 0.4283371181909879,
+      "v1_only": 0.6380596318827501,
+      "image_plus_v1": 0.6880925202523847
+    }
+  },
+  "image_ridge_alpha": {
+    "V1": 10000.0,
+    "V2": 10000.0,
+    "V3": 21544.346900318822,
+    "hV4": 10000.0
+  },
+  "seconds": 2730.3
+}

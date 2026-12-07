@@ -1,0 +1,406 @@
+{
+  "subject": 2,
+  "grid": {
+    "hidden": [
+      [
+        512
+      ]
+    ],
+    "weight_decay": [
+      3.0,
+      10.0,
+      30.0,
+      100.0
+    ],
+    "lr": [
+      0.0003,
+      0.0001,
+      3e-05,
+      1e-05
+    ]
+  },
+  "batch": 128,
+  "patience": 20,
+  "max_epochs": 600,
+  "inner_val_fraction": 0.15,
+  "optimizer": "AdamW",
+  "refit_on_full_train": true,
+  "ridge_reference": 0.6341821796620085,
+  "mlp_relu": {
+    "search": [
+      {
+        "hidden": [
+          512
+        ],
+        "weight_decay": 3.0,
+        "lr": 0.0003,
+        "inner_val_r": 0.6034624566019015,
+        "best_epoch": 23,
+        "hit_max_epochs": false
+      },
+      {
+        "hidden": [
+          512
+        ],
+        "weight_decay": 3.0,
+        "lr": 0.0001,
+        "inner_val_r": 0.6027954947980768,
+        "best_epoch": 48,
+        "hit_max_epochs": false
+      },
+      {
+        "hidden": [
+          512
+        ],
+        "weight_decay": 3.0,
+        "lr": 3e-05,
+        "inner_val_r": 0.6033335519652182,
+        "best_epoch": 118,
+        "hit_max_epochs": false
+      },
+      {
+        "hidden": [
+          512
+        ],
+        "weight_decay": 3.0,
+        "lr": 1e-05,
+        "inner_val_r": 0.6024096154214248,
+        "best_epoch": 301,
+        "hit_max_epochs": false
+      },
+      {
+        "hidden": [
+          512
+        ],
+        "weight_decay": 10.0,
+        "lr": 0.0003,
+        "inner_val_r": 0.5997147677348124,
+        "best_epoch": 15,
+        "hit_max_epochs": false
+      },
+      {
+        "hidden": [
+          512
+        ],
+        "weight_decay": 10.0,
+        "lr": 0.0001,
+        "inner_val_r": 0.6036328588155314,
+        "best_epoch": 46,
+        "hit_max_epochs": false
+      },
+      {
+        "hidden": [
+          512
+        ],
+        "weight_decay": 10.0,
+        "lr": 3e-05,
+        "inner_val_r": 0.6033076564194703,
+        "best_epoch": 126,
+        "hit_max_epochs": false
+      },
+      {
+        "hidden": [
+          512
+        ],
+        "weight_decay": 10.0,
+        "lr": 1e-05,
+        "inner_val_r": 0.6028887272588066,
+        "best_epoch": 361,
+        "hit_max_epochs": false
+      },
+      {
+        "hidden": [
+          512
+        ],
+        "weight_decay": 30.0,
+        "lr": 0.0003,
+        "inner_val_r": 0.5748638846316998,
+        "best_epoch": 11,
+        "hit_max_epochs": false
+      },
+      {
+        "hidden": [
+          512
+        ],
+        "weight_decay": 30.0,
+        "lr": 0.0001,
+        "inner_val_r": 0.5814767791897961,
+        "best_epoch": 67,
+        "hit_max_epochs": false
+      },
+      {
+        "hidden": [
+          512
+        ],
+        "weight_decay": 30.0,
+        "lr": 3e-05,
+        "inner_val_r": 0.5821499650259045,
+        "best_epoch": 115,
+        "hit_max_epochs": false
+      },
+      {
+        "hidden": [
+          512
+        ],
+        "weight_decay": 30.0,
+        "lr": 1e-05,
+        "inner_val_r": 0.5820321469245628,
+        "best_epoch": 362,
+        "hit_max_epochs": false
+      },
+      {
+        "hidden": [
+          512
+        ],
+        "weight_decay": 100.0,
+        "lr": 0.0003,
+        "inner_val_r": 0.5161284774071064,
+        "best_epoch": 18,
+        "hit_max_epochs": false
+      },
+      {
+        "hidden": [
+          512
+        ],
+        "weight_decay": 100.0,
+        "lr": 0.0001,
+        "inner_val_r": 0.5211886310307381,
+        "best_epoch": 32,
+        "hit_max_epochs": false
+      },
+      {
+        "hidden": [
+          512
+        ],
+        "weight_decay": 100.0,
+        "lr": 3e-05,
+        "inner_val_r": 0.5206643816815208,
+        "best_epoch": 61,
+        "hit_max_epochs": false
+      },
+      {
+        "hidden": [
+          512
+        ],
+        "weight_decay": 100.0,
+        "lr": 1e-05,
+        "inner_val_r": 0.5202741261229262,
+        "best_epoch": 160,
+        "hit_max_epochs": false
+      }
+    ],
+    "selected": {
+      "hidden": [
+        512
+      ],
+      "weight_decay": 10.0,
+      "lr": 0.0001
+    },
+    "refit_epochs": 39,
+    "grid_edge": [],
+    "hit_max_epochs": false,
+    "test_mean_r_per_seed": [
+      0.6151599861391731,
+      0.6152000989835773,
+      0.616163549244908,
+      0.6131764470422607,
+      0.6163737479960357,
+      0.6156026355551159,
+      0.6155001318291298,
+      0.6150721727250966,
+      0.6154812989184459,
+      0.6158478459215293
+    ],
+    "test_mean_r_seed_avg": 0.6153577914355273
+  },
+  "mlp_linear": {
+    "search": [
+      {
+        "hidden": [
+          512
+        ],
+        "weight_decay": 3.0,
+        "lr": 0.0003,
+        "inner_val_r": 0.6130337326767121,
+        "best_epoch": 23,
+        "hit_max_epochs": false
+      },
+      {
+        "hidden": [
+          512
+        ],
+        "weight_decay": 3.0,
+        "lr": 0.0001,
+        "inner_val_r": 0.6169117030138619,
+        "best_epoch": 86,
+        "hit_max_epochs": false
+      },
+      {
+        "hidden": [
+          512
+        ],
+        "weight_decay": 3.0,
+        "lr": 3e-05,
+        "inner_val_r": 0.6152218255540776,
+        "best_epoch": 132,
+        "hit_max_epochs": false
+      },
+      {
+        "hidden": [
+          512
+        ],
+        "weight_decay": 3.0,
+        "lr": 1e-05,
+        "inner_val_r": 0.6129786351745339,
+        "best_epoch": 268,
+        "hit_max_epochs": false
+      },
+      {
+        "hidden": [
+          512
+        ],
+        "weight_decay": 10.0,
+        "lr": 0.0003,
+        "inner_val_r": 0.6059157017133218,
+        "best_epoch": 15,
+        "hit_max_epochs": false
+      },
+      {
+        "hidden": [
+          512
+        ],
+        "weight_decay": 10.0,
+        "lr": 0.0001,
+        "inner_val_r": 0.6098690513126768,
+        "best_epoch": 62,
+        "hit_max_epochs": false
+      },
+      {
+        "hidden": [
+          512
+        ],
+        "weight_decay": 10.0,
+        "lr": 3e-05,
+        "inner_val_r": 0.6113576621170537,
+        "best_epoch": 132,
+        "hit_max_epochs": false
+      },
+      {
+        "hidden": [
+          512
+        ],
+        "weight_decay": 10.0,
+        "lr": 1e-05,
+        "inner_val_r": 0.6106603268423051,
+        "best_epoch": 293,
+        "hit_max_epochs": false
+      },
+      {
+        "hidden": [
+          512
+        ],
+        "weight_decay": 30.0,
+        "lr": 0.0003,
+        "inner_val_r": 0.5814293350050864,
+        "best_epoch": 26,
+        "hit_max_epochs": false
+      },
+      {
+        "hidden": [
+          512
+        ],
+        "weight_decay": 30.0,
+        "lr": 0.0001,
+        "inner_val_r": 0.5888274379783078,
+        "best_epoch": 22,
+        "hit_max_epochs": false
+      },
+      {
+        "hidden": [
+          512
+        ],
+        "weight_decay": 30.0,
+        "lr": 3e-05,
+        "inner_val_r": 0.5914732721266412,
+        "best_epoch": 95,
+        "hit_max_epochs": false
+      },
+      {
+        "hidden": [
+          512
+        ],
+        "weight_decay": 30.0,
+        "lr": 1e-05,
+        "inner_val_r": 0.5918604447286623,
+        "best_epoch": 212,
+        "hit_max_epochs": false
+      },
+      {
+        "hidden": [
+          512
+        ],
+        "weight_decay": 100.0,
+        "lr": 0.0003,
+        "inner_val_r": 0.5398457269053121,
+        "best_epoch": 61,
+        "hit_max_epochs": false
+      },
+      {
+        "hidden": [
+          512
+        ],
+        "weight_decay": 100.0,
+        "lr": 0.0001,
+        "inner_val_r": 0.545242933400789,
+        "best_epoch": 41,
+        "hit_max_epochs": false
+      },
+      {
+        "hidden": [
+          512
+        ],
+        "weight_decay": 100.0,
+        "lr": 3e-05,
+        "inner_val_r": 0.5468725696859016,
+        "best_epoch": 94,
+        "hit_max_epochs": false
+      },
+      {
+        "hidden": [
+          512
+        ],
+        "weight_decay": 100.0,
+        "lr": 1e-05,
+        "inner_val_r": 0.5468096855194836,
+        "best_epoch": 132,
+        "hit_max_epochs": false
+      }
+    ],
+    "selected": {
+      "hidden": [
+        512
+      ],
+      "weight_decay": 3.0,
+      "lr": 0.0001
+    },
+    "refit_epochs": 73,
+    "grid_edge": [
+      "weight_decay"
+    ],
+    "hit_max_epochs": false,
+    "test_mean_r_per_seed": [
+      0.6271050351464003,
+      0.6265497925985487,
+      0.6235411908916657,
+      0.6279284337032007,
+      0.6274543287473654,
+      0.6268161647838608,
+      0.6265458250182349,
+      0.6263695543608827,
+      0.6237751680956382,
+      0.626739123664687
+    ],
+    "test_mean_r_seed_avg": 0.6262824617010484
+  },
+  "seconds": 4001.9
+}

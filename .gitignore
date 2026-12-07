@@ -1,0 +1,8 @@
+__pycache__/
+*.pyc
+.DS_Store
+# Raw data are not redistributed (see README). Large per-run arrays are not tracked.
+/data/
+outputs_nsd/subj*/**/*.npy
+outputs_nsd/subj*/**/*.npz
+!outputs_nsd/subj*/split.npz
