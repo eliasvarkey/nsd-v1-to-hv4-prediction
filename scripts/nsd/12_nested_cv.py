@@ -31,6 +31,19 @@ H = _load("hier", "03_hierarchy_and_scaling.py")
 F = _load("fine", "08_fine_ridge_check.py")
 ST = _load("stats", "04_stats.py")
 
+# Numerical fallback (added after subject 6 crashed with "SVD did not converge"; no analysis setting changed):
+# if the default LAPACK SVD fails to converge, recompute the same decomposition with the slower but
+# more robust gesvd driver. The result is the same SVD; only the algorithm used to compute it differs.
+_np_svd = np.linalg.svd
+def _robust_svd(a, full_matrices=True, compute_uv=True, hermitian=False):
+    try:
+        return _np_svd(a, full_matrices=full_matrices, compute_uv=compute_uv, hermitian=hermitian)
+    except np.linalg.LinAlgError:
+        import scipy.linalg
+        print("  (SVD fallback: gesvd)", flush=True)
+        return scipy.linalg.svd(a, full_matrices=full_matrices, compute_uv=compute_uv, lapack_driver="gesvd")
+np.linalg.svd = _robust_svd
+
 OUTER_FOLDS = 5
 OUTER_SEED = 12345
 TARGET = "hV4"
