@@ -223,4 +223,24 @@ ax.set_xticks(range(3)); ax.set_xticklabels(["V1→V2", "V1→V3", "V1→V4"]); 
 ax.set_ylabel("Kernel ridge − ridge (Δr)")
 ax.legend(frameon=False, loc="upper left")
 save(fig, "figS1_vim1")
+
+# ---------- Figure 5: resolution of the ridge penalty grid (simulation with a linear truth, and NSD V1 -> hV4) ----------
+# Needs outputs_nsd/grid_simulation.json (made by 10_grid_simulation.py).
+GS = os.path.join(D, "grid_simulation.json")
+if os.path.exists(GS):
+    sim = np.array([[r["gain_vs_coarse"], r["gain_vs_fine"]] for r in json.load(open(GS))["runs"]])
+    nsd = np.array([[P[s]["main"]["hV4"]["gain_coarse"], P[s]["main"]["hV4"]["gain_fine"]] for s in SUB])
+    fig, axs = plt.subplots(1, 2, figsize=(5.0, 2.7), sharey=True, gridspec_kw={"wspace": 0.1})
+    for ax, g, ttl in ((axs[0], sim, "Simulation: exactly linear truth"), (axs[1], nsd, "NSD data: V1 → hV4")):
+        for row in g:
+            ax.plot([0, 1], row, color=C["grey"], lw=0.6, alpha=0.8, marker="o", ms=2.2)
+        m, se = mean_sem(g)
+        ax.errorbar([0, 1], m, yerr=se, color=C["krr"], lw=1.6, marker="o", ms=4, capsize=2.5, zorder=3)
+        ax.axhline(0, color="black", lw=0.7, ls="--")
+        ax.set_xticks([0, 1]); ax.set_xticklabels(["Coarse\n(22 values)", "Fine\n(281 values)"]); ax.set_xlim(-0.4, 1.4)
+        ax.set_xlabel("Penalty grid used for ridge")
+        ax.set_title(ttl, loc="left", pad=4)
+    axs[0].set_ylabel("Kernel ridge − ridge (Δr)")
+    letter(axs[0], "A", dx=-0.3); letter(axs[1], "B", dx=-0.1)
+    save(fig, "fig5_grid_resolution")
 print("done", sorted(os.listdir(OUTD)))
