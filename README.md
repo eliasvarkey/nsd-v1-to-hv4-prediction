@@ -2,9 +2,9 @@
 
 Code, per-subject results and figure scripts for:
 
-Varkey, E. *Cross-area prediction from V1 in human visual cortex is mostly linear, with a small but consistent nonlinear component.* Submitted to *Brain Sciences*.
+Varkey, E., Renta, M., Kasem, N. and Qin, X. *Finely Tuned Ridge Regression Captures Most Cross-Area Predictability from V1 to Later Visual Cortex in fMRI.* Manuscript under submission.
 
-The study asks whether nonlinear models are needed to predict V2, V3 and hV4 responses from V1 responses. It compares finely tuned ridge regression with RBF kernel ridge regression, reduced-rank ridge, a composed V1 to V2 to V3 to hV4 chain and neural networks. The main analysis uses 8 subjects from the Natural Scenes Dataset (NSD), and the comparison is replicated in 2 vim-1 subjects.
+The study asks whether nonlinear models are needed to predict V2, V3 and hV4 responses from V1 responses. It compares finely tuned ridge regression with RBF kernel ridge regression, reduced-rank ridge, a composed V1 to V2 to V3 to hV4 chain and neural networks. The main analysis uses 8 subjects from the Natural Scenes Dataset (NSD), and the comparison is checked in 2 vim-1 subjects.
 
 ## What is here
 
@@ -41,10 +41,11 @@ python scripts/nsd/07_image_control.py           # image-feature control (07b: b
 python scripts/nsd/08_fine_ridge_check.py        # finely tuned ridge (281 penalties)
 python scripts/nsd/10_grid_simulation.py         # simulation of the ridge penalty grid
 python scripts/nsd/11_headroom_fine.py           # headroom share against the finely tuned ridge
+python scripts/nsd/12_nested_cv.py               # confirmatory nested cross-validation, V1 -> hV4 (settings frozen in advance)
 python scripts/nsd/09_figures.py                 # figures, from the saved results only
 ```
 
-`run_revision.sh` and `run_final_fixes.sh` in `scripts/nsd/` list the order of the later reruns. Every choice (standardization, penalty, rank, kernel width, network settings) is fit on training images only, and the held-out test images are used once for the final scores.
+`run_revision.sh` and `run_final_fixes.sh` in `scripts/nsd/` list the order of the later reruns. Every choice (standardization, penalty, rank, kernel width, network settings) is fit on training images only. Some search grids were refined after first test scores had been computed, as described in the paper; `12_nested_cv.py`, committed before it was run, re-tests the main V1 to hV4 comparison with every setting fixed in advance (results in `outputs_nsd/nested_cv.md`).
 
 To redraw the figures without any data, run `python scripts/nsd/09_figures.py outputs_nsd`. The figures in the paper were drawn with matplotlib 3.11.2 (`pip install matplotlib==3.11.2`); that version is not the one pinned in `environment-lock.yml`, which is the analysis environment.
 
