@@ -2,7 +2,7 @@
 
 Code, per-subject results and figure scripts for:
 
-Varkey, E., Renta, M., Kasem, N. and Qin, X. *Finely Tuned Ridge Regression Captures Most Cross-Area Predictability from V1 to Later Visual Cortex in fMRI.* Manuscript under submission.
+Varkey, E., Kasem, N. and Renta, M. *Finely Tuned Ridge Regression Captures Most Cross-Area Predictability from V1 to Later Visual Cortex in fMRI.* Manuscript under submission.
 
 The study asks whether nonlinear models are needed to predict V2, V3 and hV4 responses from V1 responses. It compares finely tuned ridge regression with RBF kernel ridge regression, reduced-rank ridge, a composed V1 to V2 to V3 to hV4 chain and neural networks. The main analysis uses 8 subjects from the Natural Scenes Dataset (NSD), and the comparison is checked in 2 vim-1 subjects.
 
@@ -52,6 +52,15 @@ To redraw the figures without any data, run `python scripts/nsd/09_figures.py ou
 ## Use of AI tools
 
 ChatGPT (OpenAI; GPT-4o, GPT-4.5 and GPT-4.1, 2025) was used in short chat sessions for help with early versions of the code for the ridge regression and neural network models, which the author used as a starting point. The author reviewed this code, then used Claude (Anthropic; Opus 4.5, Opus 5, Opus 5.5 and Sonnet 5.5) to refine it and to extend the analysis and plotting code. The author directed the content, reviewed and ran all code, and checked that each analysis does what the paper describes. No AI tool was used to create or alter data.
+
+## Expected results
+
+A full run should reproduce these values (mean across the 8 NSD subjects, V1 to hV4), which are also saved in `outputs_nsd/`:
+
+- Finely tuned ridge test correlation: 0.657
+- Kernel ridge advantage over finely tuned ridge: 0.0030 (positive in 8 of 8 subjects)
+- Advantage by target: V2 0.0006, V3 0.0014, hV4 0.0030
+- Nested cross-validation advantage: 0.0031, positive in 40 of 40 outer folds (`outputs_nsd/nested_cv.md`)
 
 ## License and citation
 
